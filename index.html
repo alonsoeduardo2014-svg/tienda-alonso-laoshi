@@ -139,6 +139,17 @@ section{scroll-margin-top:70px}
 }
 @media (max-width:440px){.precios{grid-template-columns:1fr}}
 
+/* franja de la suscripción */
+.franja-plan{display:flex;align-items:center;gap:22px;flex-wrap:wrap;background:linear-gradient(135deg,#8E1A14,#C8281E);color:#fff;border-radius:20px;padding:22px 28px;margin:-6px 0 30px;box-shadow:0 14px 40px -18px rgba(94,12,14,.5);position:relative;overflow:hidden}
+.franja-plan::after{content:"";position:absolute;inset:8px;border:1px solid rgba(240,211,140,.45);border-radius:14px;pointer-events:none}
+.franja-plan .monto{font-family:"Zen Old Mincho",serif;font-weight:900;line-height:1;color:#F0D38C;white-space:nowrap}
+.franja-plan .monto b{font-size:52px}
+.franja-plan .monto small{font-size:17px;margin-left:4px;color:#FBE9BF}
+.franja-plan .texto{flex:1;min-width:220px}
+.franja-plan .texto strong{display:block;font-size:20px;margin-bottom:4px}
+.franja-plan .texto p{margin:0;font-size:15.5px;color:#FBE9BF}
+@media (max-width:540px){.franja-plan{padding:20px}.franja-plan .monto b{font-size:44px}}
+
 /* vitrina: traductor */
 .v-trad{width:100%;max-width:240px;display:grid;gap:10px}
 .onda{display:flex;align-items:center;gap:3px;height:34px;justify-content:center}
@@ -449,6 +460,14 @@ body.entrando{overflow:hidden}
         </div>
       </div>
 
+      <div class="franja-plan">
+        <div class="monto"><b>4 USD</b><small>al mes</small></div>
+        <div class="texto">
+          <strong>Una sola suscripción desbloquea todas las aplicaciones</strong>
+          <p>Todas se pueden probar gratis. Con una cuenta y 4 USD al mes tienes la versión completa de todas, y las apps nuevas que vaya subiendo también entran. Cancelas cuando quieras. El certificado se paga aparte, una sola vez.</p>
+        </div>
+      </div>
+
       <div class="apps">
         <!-- Trazos -->
         <article class="app">
@@ -464,7 +483,8 @@ body.entrando{overflow:hidden}
           </div>
           <div class="cuerpo">
             <div class="cabeza"><h3>Trazos Chinos</h3><span class="estado" data-estado="trazos"><i></i><span>Revisando…</span></span></div>
-            <p class="que">Escribe un carácter, una palabra o una frase y mira cada trazo de un color y en orden. Incluye animación, hoja de práctica en PDF para imprimir, pinyin y audio.</p>
+            <p class="que">Aprende a escribir en chino sin equivocarte en el orden: cada trazo sale de un color y en su lugar. Mira la animación, escucha la pronunciación e imprime tu hoja de práctica en PDF.</p>
+            <div class="precios"><div class="precio gratis"><b>Gratis</b><span>Caracteres sueltos de HSK1, con todas las funciones.</span></div><div class="precio pago"><b>Con la suscripción</b><span>Palabras y frases completas, y caracteres de cualquier nivel.</span></div></div>
             <a class="boton" href="https://trazos-chinos.onrender.com" data-app="trazos" data-nombre="Trazos Chinos">Empezar gratis</a>
           </div>
           <div class="etiqueta" aria-hidden="true"><b>Gratis</b><span>pruébala</span></div>
@@ -480,7 +500,8 @@ body.entrando{overflow:hidden}
           </div>
           <div class="cuerpo">
             <div class="cabeza"><h3>Tarjetas Chinas</h3><span class="estado" data-estado="tarjetas"><i></i><span>Revisando…</span></span></div>
-            <p class="que">Haz tus propias tarjetas de estudio: escribe la palabra y sale con sus trazos de colores, pinyin, traducción y audio. Estúdialas volteándolas, juega memorama con ellas e imprímelas para recortar.</p>
+            <p class="que">Crea tus propias tarjetas, escucha la pronunciación, practica con memorama y aprende vocabulario chino desde tu celular. Cada tarjeta sale con sus trazos de colores, pinyin y traducción, y puedes imprimirlas para recortar.</p>
+            <div class="precios"><div class="precio gratis"><b>Gratis</b><span>Hasta 6 tarjetas de un carácter, con memorama y PDF.</span></div><div class="precio pago"><b>Con la suscripción</b><span>Todas las tarjetas que quieras, con palabras de varios caracteres.</span></div></div>
             <a class="boton" href="tarjetas/" data-app="tarjetas" data-nombre="Tarjetas Chinas">Empezar gratis</a>
           </div>
           <div class="etiqueta" aria-hidden="true"><b>Gratis</b><span>pruébala</span></div>
@@ -506,7 +527,8 @@ body.entrando{overflow:hidden}
           </div>
           <div class="cuerpo">
             <div class="cabeza"><h3>Mapa del mundo en chino</h3><span class="estado" data-estado="mapa"><i></i><span>Revisando…</span></span></div>
-            <p class="que">Toca cualquier país, mar u océano y aparece su nombre en chino con pinyin y pronunciación. Tiene buscador, juego de preguntas y mapas por dentro de cada país, con estados y provincias.</p>
+            <p class="que">Aprende a decir en chino los países, mares y océanos jugando: toca el mapa y aparece el nombre con pinyin. Practica con el buscador y el juego de preguntas, y entra a los estados y provincias de cada país.</p>
+            <div class="precios"><div class="precio gratis"><b>Gratis</b><span>Todos los países y el juego del mundo.</span></div><div class="precio pago"><b>Con la suscripción</b><span>El audio, y los estados y provincias con su propio juego.</span></div></div>
             <a class="boton" href="https://mapa-chino.onrender.com" data-app="mapa" data-nombre="el Mapa del mundo en chino">Empezar gratis</a>
           </div>
           <div class="etiqueta" aria-hidden="true"><b>Gratis</b><span>pruébala</span></div>
@@ -526,7 +548,8 @@ body.entrando{overflow:hidden}
           </div>
           <div class="cuerpo">
             <div class="cabeza"><h3>Certificado de Nombre Chino</h3><span class="estado" data-estado="certificado"><i></i><span>Revisando…</span></span></div>
-            <p class="que">Elige tu nombre en chino entre más de 200 opciones, con su significado y pinyin. Agrega tu foto y recibe un certificado decorativo con tu signo del zodiaco chino. Es un recuerdo, no un documento oficial.</p>
+            <p class="que">Ten tu propio nombre en chino y llévatelo de recuerdo: elige entre más de 200 opciones con su significado y pinyin, agrega tu foto y tu signo del zodiaco chino. Es un recuerdo decorativo, no un documento oficial.</p>
+            <div class="precios"><div class="precio gratis"><b>Gratis</b><span>Elige tu nombre y arma tu certificado.</span></div><div class="precio pago"><b>Pago único: 3 USD</b><span>Para descargarlo. No entra en la suscripción.</span></div></div>
             <a class="boton" href="https://certificado-nombre-chino.onrender.com" data-app="certificado" data-nombre="el Certificado de Nombre Chino">Crear mi certificado</a>
           </div>
           <div class="etiqueta" aria-hidden="true"><b>Gratis</b><span>pruébala</span></div>
@@ -544,7 +567,8 @@ body.entrando{overflow:hidden}
           </div>
           <div class="cuerpo">
             <div class="cabeza"><h3>Stickers Chinos</h3><span class="estado" data-estado="stickers"><i></i><span>Revisando…</span></span></div>
-            <p class="que">Escenarios chinos para decorar con stickers como tú quieras: jardín, palacio, salón de clases, pueblo de agua y más. Al poner cada sticker escuchas su nombre en chino con pinyin, y al final guardas la foto de tu creación.</p>
+            <p class="que">Aprende vocabulario jugando y decorando: arma un jardín, un palacio, un salón de clases o un pueblo de agua con stickers. Cada sticker te dice su nombre en chino con pinyin, y al final guardas la foto de tu creación.</p>
+            <div class="precios"><div class="precio gratis"><b>Gratis</b><span>Los escenarios marcados como gratis.</span></div><div class="precio pago"><b>Con la suscripción</b><span>Todos los escenarios y stickers.</span></div></div>
             <a class="boton" href="stickers/" data-app="stickers" data-nombre="Stickers Chinos">Empezar gratis</a>
           </div>
           <div class="etiqueta" aria-hidden="true"><b>Gratis</b><span>pruébala</span></div>
@@ -560,7 +584,8 @@ body.entrando{overflow:hidden}
           </div>
           <div class="cuerpo">
             <div class="cabeza"><h3>Traductor de audio</h3><span class="estado" data-estado="traductor"><i></i><span>Revisando…</span></span></div>
-            <p class="que">Sube un MP3 en chino y recibe, frase por frase, los caracteres, el pinyin y la traducción al español. También funciona con inglés, japonés, coreano, francés, italiano y alemán.</p>
+            <p class="que">Entiende cualquier audio en chino: súbelo y recibe, frase por frase, los caracteres, el pinyin y la traducción al español. Ideal para tus tareas, canciones y ejercicios de escucha. También sirve con inglés, japonés, coreano, francés, italiano y alemán.</p>
+            <div class="precios"><div class="precio gratis"><b>Gratis</b><span>3 audios al día.</span></div><div class="precio pago"><b>Con la suscripción</b><span>100 audios al mes. ¿Necesitas más? Hay un plan de 6 USD con 200.</span></div></div>
             <a class="boton" href="https://traductor-audio-backend.onrender.com" data-app="traductor" data-nombre="el Traductor de audio">Empezar gratis</a>
           </div>
           <div class="etiqueta" aria-hidden="true"><b>Gratis</b><span>pruébala</span></div>
@@ -593,7 +618,7 @@ body.entrando{overflow:hidden}
         <div class="preguntas">
           <details open>
             <summary>¿Cuánto cuesta?</summary>
-            <p>Todas las aplicaciones tienen una parte gratis para que las pruebes. Si quieres la versión completa, dentro de la aplicación creas una cuenta gratis con tu correo y ahí ves el plan mensual.</p>
+            <p>Todas las aplicaciones tienen una parte gratis para que las pruebes. La versión completa de todas cuesta 4 USD al mes con una sola suscripción: creas una cuenta gratis con tu correo dentro de cualquier app y con esa misma cuenta se desbloquean todas. El certificado es aparte: pagas 3 USD una sola vez para descargarlo.</p>
           </details>
           <details>
             <summary>¿Cómo pago?</summary>
@@ -659,7 +684,7 @@ body.entrando{overflow:hidden}
   <div class="caja">
     <div class="rueda" aria-hidden="true"></div>
     <h3 id="veloTit">Abriendo la aplicación</h3>
-    <p id="veloTxt">Si estaba dormida, puede tardar hasta un minuto en abrir. No cierres esta página.</p>
+    <p id="veloTxt">La primera vez puede tardar hasta un minuto en abrir. No cierres esta página.</p>
     <button class="boton" id="veloCancelar" type="button">Quedarme en la tienda</button>
   </div>
 </div>
@@ -687,6 +712,11 @@ body.entrando{overflow:hidden}
 // ------------------------------------------------------------------
 const LINK_YOUTUBE = "https://www.youtube.com/channel/UCYuxfIEJYPufptQ4yC28abQ";
 
+// Contador privado de visitas (GoatCounter, gratis). Escribe aquí el nombre
+// que elegiste al crear tu cuenta en goatcounter.com (ejemplo: "alonsolaoshi").
+// Mientras esté vacío, el contador no hace nada.
+const CONTADOR = "";
+
 // Direcciones que se "tocan" para despertar cada aplicación.
 const DESPERTAR = {
   traductor: ["https://traductor-audio-backend.onrender.com/salud"],
@@ -701,6 +731,21 @@ const DESPERTAR = {
   const a = document.getElementById(id); if (a) a.href = LINK_YOUTUBE;
 });
 document.getElementById("anio").textContent = new Date().getFullYear();
+
+// --- contador privado de visitas y de clics en cada app ---
+if (CONTADOR) {
+  const sc = document.createElement("script");
+  sc.async = true;
+  sc.src = "https://gc.zgo.at/count.js";
+  sc.dataset.goatcounter = "https://" + CONTADOR + ".goatcounter.com/count";
+  document.head.appendChild(sc);
+}
+function contarClic(app) {
+  try {
+    if (window.goatcounter && window.goatcounter.count)
+      window.goatcounter.count({ path: "clic-" + app, title: "Clic en " + app, event: true });
+  } catch (e) {}
+}
 
 // --- entrada animada: dura unos 3 segundos; "Entrar" la salta ---
 (() => {
@@ -764,9 +809,8 @@ document.querySelectorAll("a[data-app]").forEach(a => {
     e.preventDefault();
     const app = a.dataset.app;
     veloTit.textContent = "Abriendo " + a.dataset.nombre;
-    veloTxt.textContent = listas[app]
-      ? "Un momento…"
-      : "Si estaba dormida, puede tardar hasta un minuto en abrir. No cierres esta página.";
+    veloTxt.textContent = "La primera vez puede tardar hasta un minuto en abrir. No cierres esta página.";
+    contarClic(app);
     velo.classList.add("on");
     destino = setTimeout(() => { location.href = a.href; }, 350);
   });
